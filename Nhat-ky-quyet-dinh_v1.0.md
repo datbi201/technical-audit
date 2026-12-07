@@ -2,7 +2,7 @@
 
 Ngày: 2026-12-07 · Dự án: skill thẩm định báo cáo / tài liệu kỹ thuật, song ngữ.
 
-## Quyết định 1 — Hai lớp (Đạt, 2026-12-07)
+## Quyết định 1 — Hai lớp (maintainer, 2026-12-07)
 
 Skill làm hai lớp: Lớp 1 hình thức (lấy sẵn từ wondelai
 `technical-documentation`: chẩn đoán 10 điểm + cổng blocking) và Lớp 2 nội
@@ -11,7 +11,7 @@ tính lại số học, đơn vị, đối chiếu chéo, trích dẫn, kiểm t
 ăn mòn, đối chiếu bản gốc tiêu chuẩn). Chạy Lớp 2 trước, Lớp 1 sau, trả một
 báo cáo gộp duy nhất. Skill không chứng nhận hay phê duyệt báo cáo.
 
-## Quyết định 2 — Chép 1 skill, không fork nguyên repo (Đạt, 2026-12-07)
+## Quyết định 2 — Chép 1 skill, không fork nguyên repo (maintainer, 2026-12-07)
 
 Repo wondelai/skills là monorepo chứa nhiều skill/plugin không liên quan; fork
 nguyên repo sẽ mang theo tất cả. Quyết định: chép đúng thư mục
@@ -35,9 +35,9 @@ nội dung (giấy phép MIT cho phép), ghi công tác giả gốc + commit ngu
 ## Cổng kiểm
 
 - **G1 — Thiết kế:** file `Thiet-ke-skill-tham-dinh-ky-thuat_v1.0.md` (chat
-  Academic Humanizer VN) + hai quyết định trên. Đạt duyệt thì đóng.
-- **G2 — Thử trên báo cáo thật:** chạy bộ hai lớp trên 2–3 báo cáo thật của
-  Đạt, Đạt đọc báo cáo findings và duyệt thì đóng.
-- **G3 — Phát hành:** repo `datbi201/technical-audit` lên GitHub (Đạt tạo repo
-  vì ứng dụng GitHub của Lisa không tạo được repo), đẩy bộ file này, cài thử
+  Academic Humanizer VN) + hai quyết định trên. Maintainer duyệt thì đóng.
+- **G2 — Thử trên báo cáo thật:** chạy bộ hai lớp trên 2–3 báo cáo thật,
+  maintainer đọc báo cáo findings và duyệt thì đóng.
+- **G3 — Phát hành:** repo `datbi201/technical-audit` lên GitHub (maintainer tạo
+  repo vì ứng dụng GitHub của Lisa không tạo được repo), đẩy bộ file này, cài thử
   bằng `npx skills add` trên Claude Code / Codex / Antigravity.

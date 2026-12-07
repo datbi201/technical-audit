@@ -22,8 +22,7 @@ can trace where each rule comes from:
   the new commit, bump the revision.
 
 - **Layer 2 — content** is packaged from a review skill the author had already
-  used on real technical reports (appraisals of the PM3–Ca Mau and PVEP–Cuu
-  Long corrosion studies, 2026). It was written for this repo as
+  used on real technical reports. It was written for this repo as
   `technical-audit` (English) and translated, with the same check logic, as
   `technical-audit-vi` (Vietnamese). Nothing in Layer 2 is copied from a
   third party: the arithmetic, unit, cross-check and domain rules are the
@@ -130,8 +129,7 @@ cũng truy được từng quy tắc từ đâu ra:
   mục, ghi commit mới, tăng rev.
 
 - **Lớp 2 — nội dung** được đóng gói từ một skill thẩm định mà tác giả đã dùng
-  trên báo cáo thật (thẩm định các nghiên cứu ăn mòn PM3–Ca Mau và PVEP–Cửu
-  Long, 2026). Skill viết cho repo này là `technical-audit` (tiếng Anh) và bản
+  trên các báo cáo kỹ thuật thật. Skill viết cho repo này là `technical-audit` (tiếng Anh) và bản
   dịch cùng logic kiểm tra là `technical-audit-vi` (tiếng Việt). Không có gì
   trong Lớp 2 sao chép từ bên thứ ba: các quy tắc số học, đơn vị, đối chiếu
   chéo và kiểm tra theo lĩnh vực là kinh nghiệm thẩm định của chính tác giả, và
